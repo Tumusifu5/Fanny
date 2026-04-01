@@ -1,0 +1,16 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #04523e;
+    color: #ffff;
+    height: 54px;
+
+}
+.links-btn{
+    display: flex;
+    gap: 45px;
+    margin-right: 19px;
+    text-decoration: none;
+    color: #ffff;
+}
